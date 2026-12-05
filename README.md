@@ -7,3 +7,7 @@ Qwen3-4B grid model with per-task LoRA test-time training, Turbo DFS decoding, t
 Derived from public notebooks by Koushik Rudra (Failed in AIMO), mikelou1 (GPU-resident DFS patch), Yusuke Togashi (fair-share scheduling), Luxshan Thavarasa (dual-pass pooling) and Mayank Raj (symbolic LOO pre-pass, combined pipeline). Model and flash-patch by sorokin.
 
 Submitted as a private Kaggle kernel; published here for the record.
+
+## arc2-full-eval-run.ipynb
+
+Same pipeline, run instead over all 120 public evaluation tasks, whose answers are known. Candidates get copied out so the selection logic (`score_kgmon` weighting, pass A vs. pass B, thresholds) could be tuned offline against ground truth before picking the configuration submitted above.
